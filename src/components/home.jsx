@@ -7,7 +7,7 @@ function Home() {
       <div className="home-content">
         <p className="intro">HELLO, I'M</p>
 
-        <h1>Your Name</h1>
+        <h1>Gundlapalli Vishal</h1>
 
         <h2>Aspiring AI Analyst</h2>
 
